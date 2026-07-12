@@ -4,7 +4,7 @@ command java Server. This sets up the server for the clients to connect
 to. It also contains the log for interactions. After the Server is 
 compiled and run, then do the same for Client. A simple GUI should appear
 with instructions on how to submit a vote.
-to run and test multiple instances of the Client in Windows Command use:
+to simultaneously run and test multiple instances of the Client in Windows Command use:
  start cmd /k java Client
 start cmd /k java Client
 start cmd /k java Client
